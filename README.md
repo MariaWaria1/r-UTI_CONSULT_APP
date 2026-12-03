@@ -26,7 +26,7 @@ It provides a structured, guideline-informed approach intended to support clinic
 
 ## Repository Contents
 
-- `ruti-consult-app/` – Source files of the web application developed by the project author.
+- `ruti-consult-app/` – Source files of the web application developed by Doctor Carlo Piscicelli.
 - `Research_Report/` – Research report describing the rationale, methodology and development of the application.
 - `Documentation/` – Supporting project documentation.
 
