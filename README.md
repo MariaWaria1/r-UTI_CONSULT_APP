@@ -22,7 +22,7 @@ It provides a structured, guideline-informed approach intended to support clinic
 
 ## Application Access
 
-**Online application:** [INSERT APPLICATION URL]
+**Online application:** [https://ruti-consult.vercel.app. ]
 
 ## Repository Contents
 
