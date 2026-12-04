@@ -30,6 +30,13 @@ It provides a structured, guideline-informed approach intended to support clinic
 - `Research_Report/` – Research report describing the rationale, methodology and development of the application.
 - `Documentation/` – Supporting project documentation.
 
+## Study Materials
+
+This folder contains the research instruments developed for the evaluation of rUTI·CONSULT:
+
+- **Study Vignette:** clinical scenario used to contextualise the assessment and evaluation of the application.
+- **Study Questionnaire:** questionnaire designed to collect participants' feedback and assess their experience with the application.
+
 ## Technology
 
 - HTML
